@@ -1,35 +1,29 @@
-# ✦ Andromeda
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080412,50:32105C,100:8B42C5&height=180&section=header&text=ANDROMEDA&fontSize=55&fontColor=EAD7FF&fontAlignY=40&desc=Explore%20beyond%20the%20ordinary.&descAlignY=62&descSize=16" width="100%" />
-</p>
 
-<p align="center">
-  <b>A Gorilla Tag modification project.</b>
-  <br>
-  Customization · Movement · Visuals · More
-</p>
+# \<div align="center">Andromeda\</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PROJECT-ANDROMEDA-8B42C5?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/GAME-GORILLA%20TAG-6B36A8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/STATUS-RELEASED-9B65D0?style=for-the-badge" />
-</p>
+\<div align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050a0c,50:10373c,100:26d9e8&height=180&section=header&text=ANDROMEDA&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38](https://capsule-render.vercel.app/api?type=waving\&color=0:050a0c,50:10373c,100:26d9e8\&height=180\&section=header\&text=ANDROMEDA\&fontSize=50\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38)" width="100%" />
+
+**A Gorilla Tag mod project built for customization, movement, and fun.**
+
+&#x20; \<img src="[https://img.shields.io/badge/PROJECT-ANDROMEDA-26d9e8?style=for-the-badge](https://img.shields.io/badge/PROJECT-ANDROMEDA-26d9e8?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/GAME-GORILLA%20TAG-10373c?style=for-the-badge](https://img.shields.io/badge/GAME-GORILLA%20TAG-10373c?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-071013?style=for-the-badge](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-071013?style=for-the-badge)" />
+\</div>
 
 ---
 
-## ✧ About
+## About
 
-**Andromeda** is a Gorilla Tag modification project bringing together a wide variety of gameplay modifications, customization options, and experimental features into one organized experience.
+Andromeda is a Gorilla Tag mod project featuring a collection of customization options, movement modifications, visual effects, and experimental features.
 
-Designed with a focus on accessibility, flexibility, and customization, Andromeda features an extensive collection of modifications organized into dedicated categories. From movement adjustments and custom rig animations to visual enhancements and world customization, there's plenty to explore.
+Designed with a clean interface and an emphasis on accessibility, Andromeda brings different features together in one place.
 
-The goal is to create an all-in-one modification experience with a clean interface, straightforward controls, and an expanding collection of features.
+## Features
 
-## ✧ Features
-
-<details>
-<summary><b>Movement</b></summary>
+\<details>
+\<summary>\<b>Movement\</b>\</summary>
 
 - Platforms
 - Iron Monke
@@ -38,17 +32,17 @@ The goal is to create an all-in-one modification experience with a clean interfa
 - Air Brake
 - Grapple
 - Speed Boost
-- Low & Zero Gravity
+- Low Gravity
+- Zero Gravity
 - Wall Walk
 - Super Jump
 - Bunny Hop
 - Cruise Control
-- And more
 
-</details>
+\</details>
 
-<details>
-<summary><b>Rig Customization</b></summary>
+\<details>
+\<summary>\<b>Rig Customization\</b>\</summary>
 
 - Ghost Monke
 - Invisible Monke
@@ -62,85 +56,85 @@ The goal is to create an all-in-one modification experience with a clean interfa
 - Robot
 - Waving
 - Boxing
-- And more
 
-</details>
+\</details>
 
-<details>
-<summary><b>Visuals & World</b></summary>
+\<details>
+\<summary>\<b>Visuals & World\</b>\</summary>
 
 - Visual customization
-- Time adjustments
-- Weather modifications
-- Lighting experimentation
+- Time settings
+- Weather settings
+- Lighting options
 - Additional visual effects
 
-</details>
+\</details>
 
-<details>
-<summary><b>Fun</b></summary>
+\<details> \<summary>\<b>Fun & Experimental\</b>\</summary>
 
-- Experimental gameplay modifications
-- Additional movement interactions
-- Custom gameplay behaviors
+- Experimental gameplay features
+- Movement interactions
+- Custom behaviors
 
-</details>
+\</details>
 
-## ✧ Interface
+## Interface
 
-Andromeda features a custom-designed interface with a purple cosmic aesthetic.
+Andromeda is designed around a straightforward menu experience.
 
-- Organized category navigation
-- Individual modification toggles
-- Clear enabled/disabled indicators
+- Organized feature categories
+- Easy-to-use toggles
+- Clear enabled and disabled indicators
 - Page navigation
-- Draggable window
+- Draggable menu window
 - Keyboard controls
 
-## ✧ Screenshots
+## Screenshots
 
-<p align="center">
-  <i>Screenshots coming soon.</i>
-</p>
+\<div align="center">
 
-<!-- Add screenshots here:
-<p align="center">
-  <img src="screenshots/menu.png" width="80%" />
-</p>
--->
+*Screenshots coming soon.*
 
-## ✧ Download
+\</div>
 
-Visit the official releases page to find the latest available version.
+\<!-- Add screenshots here:
+\<img src="YOUR_IMAGE_URL" width="700">
+\-->
 
-<p align="center">
-  <a href="https://github.com/YOUR_USERNAME/Andromeda/releases">
-    <img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-8B42C5?style=for-the-badge&logo=github" />
-  </a>
-</p>
+## Download
 
-## ✧ Community
+Get the latest available build from the GitHub Releases page:
 
-Have suggestions, need help, or want to follow development?
+\<div align="center">
 
-<p align="center">
-  <a href="https://discord.gg/zBcFHCwDU4">
-    <img src="https://img.shields.io/badge/JOIN%20OUR-DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-  </a>
-</p>
+[**Download Andromeda**](https://github.com/uhhrux/Andromeda/releases)
 
-## ✧ Disclaimer
+\</div>
 
-Andromeda is an independent community modification project. It is not affiliated with, endorsed by, or officially supported by Another Axiom or Gorilla Tag.
+## Community
 
-Please use modifications responsibly and respect other players and applicable game rules.
+Have questions, suggestions, or feedback?
+
+\<div align="center">
+
+
+
+\</div>
+
+## Disclaimer
+
+Andromeda is an unofficial community-made project and is not affiliated with, endorsed by, or associated with Another Axiom or Gorilla Tag.
+
+Use mods responsibly and respect other players and game rules.
 
 ---
 
-<p align="center">
-  <b>ANDROMEDA</b>
-  <br>
-  <i>Explore beyond the ordinary.</i>
-  <br><br>
-  ✦
-</p>
+\<div align="center">
+
+**ANDROMEDA**
+
+*Explore beyond the ordinary.*
+
+Made by [@uhhrux](https://github.com/uhhrux)
+
+\</div>
