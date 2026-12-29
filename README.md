@@ -13,7 +13,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/PROJECT-ANDROMEDA-8B42C5?style=for-the-badge" />
   <img src="https://img.shields.io/badge/GAME-GORILLA%20TAG-6B36A8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-9B65D0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-RELEASED-9B65D0?style=for-the-badge" />
 </p>
 
 ---
